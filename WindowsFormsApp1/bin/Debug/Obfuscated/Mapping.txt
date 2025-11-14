@@ -1,0 +1,58 @@
+Renamed Types:
+
+[WindowsFormsApp1]WindowsFormsApp1.Properties.Resources -> [WindowsFormsApp1]A.a
+{
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Resources::get_ResourceManager[0]( ) -> A
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Resources::get_Culture[0]( ) -> a
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Resources::set_Culture[1]( [mscorlib]System.Globalization.CultureInfo ) -> A
+
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Resources::.ctor[0]( ) skipped:  special name
+
+	System.Resources.ResourceManager [WindowsFormsApp1]System.Resources.ResourceManager WindowsFormsApp1.Properties.Resources::resourceMan -> A
+	System.Globalization.CultureInfo [WindowsFormsApp1]System.Globalization.CultureInfo WindowsFormsApp1.Properties.Resources::resourceCulture -> A
+
+	System.Resources.ResourceManager [WindowsFormsApp1]System.Resources.ResourceManager WindowsFormsApp1.Properties.Resources::ResourceManager -> A
+	System.Globalization.CultureInfo [WindowsFormsApp1]System.Globalization.CultureInfo WindowsFormsApp1.Properties.Resources::Culture -> a
+}
+
+[WindowsFormsApp1]WindowsFormsApp1.Properties.Settings -> [WindowsFormsApp1]A.B
+{
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Settings::get_Default[0]( ) -> A
+
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Settings::.ctor[0]( ) skipped:  special name
+	[WindowsFormsApp1]WindowsFormsApp1.Properties.Settings::.cctor[0]( ) skipped:  special name
+
+	WindowsFormsApp1.Properties.Settings [WindowsFormsApp1]WindowsFormsApp1.Properties.Settings WindowsFormsApp1.Properties.Settings::defaultInstance -> A
+
+	WindowsFormsApp1.Properties.Settings [WindowsFormsApp1]WindowsFormsApp1.Properties.Settings WindowsFormsApp1.Properties.Settings::Default -> dropped
+}
+
+[WindowsFormsApp1]WindowsFormsApp1.Program -> [WindowsFormsApp1]A.A
+{
+	[WindowsFormsApp1]WindowsFormsApp1.Program::Main[0]( ) -> A
+}
+
+Skipped Types:
+
+[WindowsFormsApp1]WindowsFormsApp1.Form1 skipped:  KeepPublicApi option in configuration
+{
+	[WindowsFormsApp1]WindowsFormsApp1.Form1::button1_Click[2]( [mscorlib]System.Object, [mscorlib]System.EventArgs ) -> A
+	[WindowsFormsApp1]WindowsFormsApp1.Form1::button2_Click[2]( [mscorlib]System.Object, [mscorlib]System.EventArgs ) -> a
+	[WindowsFormsApp1]WindowsFormsApp1.Form1::InitializeComponent[0]( ) -> A
+
+	[WindowsFormsApp1]WindowsFormsApp1.Form1::.ctor[0]( ) skipped:  special name
+	[WindowsFormsApp1]WindowsFormsApp1.Form1::Dispose[1]( [mscorlib]System.Boolean ) skipped:  external base class or interface
+
+	System.ComponentModel.IContainer [WindowsFormsApp1]System.ComponentModel.IContainer WindowsFormsApp1.Form1::components -> A
+	System.Windows.Forms.Button [WindowsFormsApp1]System.Windows.Forms.Button WindowsFormsApp1.Form1::button1 -> A
+	System.Windows.Forms.TextBox [WindowsFormsApp1]System.Windows.Forms.TextBox WindowsFormsApp1.Form1::tbxComment -> A
+	System.Windows.Forms.Button [WindowsFormsApp1]System.Windows.Forms.Button WindowsFormsApp1.Form1::button2 -> a
+}
+
+Renamed Resources:
+
+WindowsFormsApp1.Properties.Resources.resources -> A.a.resources
+
+Skipped Resources:
+
+WindowsFormsApp1.Form1.resources (KeepPublicApi option in configuration)

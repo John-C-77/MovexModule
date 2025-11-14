@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>McnsSchemGenEngine</RootNamespace>
+    <AssemblyName>McnsSchemGenEngine</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Eplan.EplApi.AFu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.AFu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.Baseu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.Baseu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.DataModelu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.DataModelu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.EServicesu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.EServicesu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.Guiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.Guiu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.HEServicesu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.HEServicesu.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.MasterDatau, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.MasterDatau.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.Starteru, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.Starteru.dll</HintPath>
+    </Reference>
+    <Reference Include="Eplan.EplApi.Systemu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=57aaa27e22f7b107, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\EPLAN\Platform\2023.0.3\Bin\Eplan.EplApi.Systemu.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controls\McnsControl.cs" />
+    <Compile Include="Controls\McnsControlColdStorage.cs" />
+    <Compile Include="Controls\McnsControlforBitIO.cs" />
+    <Compile Include="Controls\McnsControlforCFG.cs" />
+    <Compile Include="Controls\McnsControlforCTR.cs" />
+    <Compile Include="Controls\McnsControlforFan.cs" />
+    <Compile Include="Controls\McnsControlforFluorensceentLamp.cs" />
+    <Compile Include="Controls\McnsControlforMotor.cs" />
+    <Compile Include="Controls\McnsControlforNPNPNP.cs" />
+    <Compile Include="Controls\McnsControlforOption.cs" />
+    <Compile Include="Controls\McnsControlforParts.cs" />
+    <Compile Include="Controls\McnsControlforPLCMicomCard.cs" />
+    <Compile Include="Controls\McnsControlforPLCMitsubishiCard.cs" />
+    <Compile Include="Controls\McnsControlforPLCSiemensET200SP.cs" />
+    <Compile Include="Controls\McnsControlforPLCSiemensS71500.cs" />
+    <Compile Include="Controls\McnsControlforSafety.cs" />
+    <Compile Include="Controls\McnsControlforSLD.cs" />
+    <Compile Include="Controls\McnsControlforSystem.cs" />
+    <Compile Include="Controls\McnsControlforWireAndEtc.cs" />
+    <Compile Include="Models\BrakeOptionType.cs" />
+    <Compile Include="Models\CableMakerType.cs" />
+    <Compile Include="Models\CardModel.cs" />
+    <Compile Include="Models\CardType.cs" />
+    <Compile Include="Models\CBMakerType.cs" />
+    <Compile Include="Models\ControllerType.cs" />
+    <Compile Include="Models\ControlVoltageType.cs" />
+    <Compile Include="Models\EncoderType.cs" />
+    <Compile Include="Models\EnumExtention.cs" />
+    <Compile Include="Models\FluorescentType.cs" />
+    <Compile Include="Models\FunctionType.cs" />
+    <Compile Include="Models\IFBOverviewModel.cs" />
+    <Compile Include="Models\IFBType.cs" />
+    <Compile Include="Models\InstallSiteType.cs" />
+    <Compile Include="Models\InverterMakerType.cs" />
+    <Compile Include="Models\InverterRegenType.cs" />
+    <Compile Include="Models\InverterType.cs" />
+    <Compile Include="Models\IoMModel.cs" />
+    <Compile Include="Models\MotorCableType.cs" />
+    <Compile Include="Models\PartsInfo.cs" />
+    <Compile Include="Models\PowerDpType.cs" />
+    <Compile Include="Models\ResponseModel.cs" />
+    <Compile Include="Models\SensorOutputType.cs" />
+    <Compile Include="Models\SMPSMakerType.cs" />
+    <Compile Include="Models\TowerLampType.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Abstracts\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

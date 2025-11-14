@@ -1,0 +1,16 @@
+﻿<?xml version='1.0'?>
+<Obfuscator>
+	<!--<Var name="InPath" value="D:\01.Project\현대무벡스\Program\McnsSchemGenTest\WindowsFormsApp1\bin\Debug\" />-->
+	<Var name="InPath" value=".\bin\Debug" />
+	<Var name="OutPath" value="$(InPath)\Obfuscated" />
+
+
+
+	<Var name="KeepPublicApi" value="true" />
+	<Var name="HidePrivateApi" value="true" />
+	<Var name="HideStrings" value="true" />
+
+	<Module file="$(InPath)\WindowsFormsApp1.exe" />
+	
+</Obfuscator>
+

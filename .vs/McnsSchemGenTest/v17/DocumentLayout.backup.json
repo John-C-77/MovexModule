@@ -1,0 +1,986 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|d:\\01.project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\program\\mcnsschemgentest\\eplanofflinecontrol\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|solutionrelative:eplanofflinecontrol\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:McnsSchemGenTest\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgentest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:mcnsschemgentest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|d:\\01.project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\program\\mcnsschemgentest\\mcnsschemgentest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:mcnsschemgentest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\eplanofflinecontrol\\eplanofflinestarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|solutionrelative:eplanofflinecontrol\\eplanofflinestarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\IEplanInstalledInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|solutionrelative:EplanOfflineControl\\IEplanInstalledInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\EplanInstalledInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB895DA0-5034-47F3-94B9-29F66AEFE60F}|EplanOfflineControl\\EplanOfflineControl.csproj|solutionrelative:EplanOfflineControl\\EplanInstalledInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgenengine\\controls\\mcnscontrolforwireandetc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:mcnsschemgenengine\\controls\\mcnscontrolforwireandetc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgenengine\\controls\\mcnscontrolformotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:mcnsschemgenengine\\controls\\mcnscontrolformotor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:WindowsFormsApp1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgenengine\\controls\\mcnscontrolforbitio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:mcnsschemgenengine\\controls\\mcnscontrolforbitio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\DataControl\\DataTableSet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:McnsSchemGenTest\\DataControl\\DataTableSet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgenengine\\controls\\mcnscontrolforoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:mcnsschemgenengine\\controls\\mcnscontrolforoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgenengine\\controls\\mcnscontrolforplcsiemenss71500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:mcnsschemgenengine\\controls\\mcnscontrolforplcsiemenss71500.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\InverterMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SensorOutputType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\SensorOutputType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControllerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\ControllerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EnumExtention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\EnumExtention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\InverterType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Properties\\AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Properties\\AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CBMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\CBMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SMPSMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\SMPSMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforParts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforParts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\BrakeOptionType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\BrakeOptionType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\obfuscar.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:WindowsFormsApp1\\obfuscar.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PartsInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\PartsInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CableMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\CableMakerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AEFEF43-8EAD-47EE-AA97-3F9356FD26D2}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:WindowsFormsApp1\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EncoderType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\EncoderType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FluorescentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\FluorescentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\IFBType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IoMModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\IoMModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FunctionType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\FunctionType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforFan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlforFan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\mcnsschemgentest\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:mcnsschemgentest\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBOverviewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\IFBOverviewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ResponseModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\ResponseModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\CardType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\TowerLampType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\TowerLampType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControlVoltageType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\ControlVoltageType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:McnsSchemGenTest\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\CardModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\MotorCableType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\MotorCableType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PowerDpType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\PowerDpType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E661D2A5-8004-437D-92A0-1AED473AE61A}|McnsSchemGenTest\\McnsSchemGenTest.csproj|solutionrelative:McnsSchemGenTest\\Form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterRegenType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\InverterRegenType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InstallSiteType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F4380C-CB4C-4C5C-99C0-0ABC32A686CB}|McnsSchemGenEngine\\McnsSchemGenEngine.csproj|solutionrelative:McnsSchemGenEngine\\Models\\InstallSiteType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "EplanOfflineControl\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "EplanOfflineControl\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T08:53:59.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form1.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\Form1.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form1.cs",
+              "RelativeToolTip": "McnsSchemGenTest\\Form1.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAADgv04AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T09:15:44.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EplanInstalledInfo.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\EplanInstalledInfo.cs",
+              "RelativeDocumentMoniker": "EplanOfflineControl\\EplanInstalledInfo.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\EplanInstalledInfo.cs",
+              "RelativeToolTip": "EplanOfflineControl\\EplanInstalledInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:38:50.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EplanOfflineStarter.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\EplanOfflineStarter.cs",
+              "RelativeDocumentMoniker": "EplanOfflineControl\\EplanOfflineStarter.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\EplanOfflineStarter.cs",
+              "RelativeToolTip": "EplanOfflineControl\\EplanOfflineStarter.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAASwGcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:34:57.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEplanInstalledInfo.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\IEplanInstalledInfo.cs",
+              "RelativeDocumentMoniker": "EplanOfflineControl\\IEplanInstalledInfo.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\EplanOfflineControl\\IEplanInstalledInfo.cs",
+              "RelativeToolTip": "EplanOfflineControl\\IEplanInstalledInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:37:39.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form1.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\Form1.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form1.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "McnsSchemGenTest\\Form1.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T11:46:13.196Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T10:07:45.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Program.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\Program.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Program.cs",
+              "RelativeToolTip": "McnsSchemGenTest\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T13:32:20.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SensorOutputType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SensorOutputType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\SensorOutputType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SensorOutputType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\SensorOutputType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T00:55:51.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "McnsControlforBitIO.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforBitIO.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforBitIO.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforBitIO.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforBitIO.cs",
+              "ViewState": "AgIAALMDAAAAAAAAAAAYwNIDAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T06:29:29.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "McnsControlforWireAndEtc.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforWireAndEtc.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforWireAndEtc.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforWireAndEtc.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforWireAndEtc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T02:33:27.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "McnsControlforCTR.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforCTR.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAIwMUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T02:05:45.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv0UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T10:15:07.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DataTableSet.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\DataControl\\DataTableSet.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\DataControl\\DataTableSet.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\DataControl\\DataTableSet.cs",
+              "RelativeToolTip": "McnsSchemGenTest\\DataControl\\DataTableSet.cs",
+              "ViewState": "AgIAAE4CAAAAAAAAAADwv2sCAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T07:15:19.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "McnsControlforPLCSiemensS71500.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensS71500.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensS71500.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensS71500.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensS71500.cs",
+              "ViewState": "AgIAABgCAAAAAAAAAAAIwOgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T04:03:57.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T10:09:41.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "McnsControlforMotor.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforMotor.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforMotor.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforMotor.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforMotor.cs",
+              "ViewState": "AgIAAGUCAAAAAAAAAAAQwHACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T09:38:36.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ControllerType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControllerType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\ControllerType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControllerType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\ControllerType.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:28:42.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InverterMakerType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterMakerType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\InverterMakerType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterMakerType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\InverterMakerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:20:29.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "McnsControlforCFG.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforCFG.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBwAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T08:50:24.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "McnsControlforPLCSiemensET200SP.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforPLCSiemensET200SP.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T01:27:21.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "McnsControlforOption.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforOption.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforOption.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforOption.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T08:04:46.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "McnsControlforNPNPNP.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforNPNPNP.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T01:46:02.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "McnsControlforPLCMitsubishiCard.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforPLCMitsubishiCard.cs",
+              "ViewState": "AgIAAEACAAAAAAAAAAAgwFECAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:55:43.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnumExtention.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EnumExtention.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\EnumExtention.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EnumExtention.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\EnumExtention.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAQwJcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T08:46:38.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "McnsControlforSLD.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforSLD.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T04:42:20.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "McnsControl.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControl.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControl.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControl.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T08:21:03.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "McnsControlforPLCMicomCard.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforPLCMicomCard.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwCMAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T02:13:13.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InverterType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\InverterType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\InverterType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:19:27.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "McnsControlforSafety.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforSafety.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAJsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T09:38:56.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T09:49:11.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CBMakerType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CBMakerType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\CBMakerType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CBMakerType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\CBMakerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T06:35:47.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "McnsControlforSystem.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T03:55:03.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SMPSMakerType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SMPSMakerType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\SMPSMakerType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\SMPSMakerType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\SMPSMakerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T06:36:13.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "McnsControlforParts.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforParts.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforParts.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforParts.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforParts.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T08:33:43.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BrakeOptionType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\BrakeOptionType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\BrakeOptionType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\BrakeOptionType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\BrakeOptionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T05:39:03.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "obfuscar.xml",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\obfuscar.xml",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\obfuscar.xml",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\obfuscar.xml",
+              "RelativeToolTip": "WindowsFormsApp1\\obfuscar.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-03-09T08:34:09.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PartsInfo.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PartsInfo.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\PartsInfo.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PartsInfo.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\PartsInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T08:35:23.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CableMakerType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CableMakerType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\CableMakerType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CableMakerType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\CableMakerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T08:01:03.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwBoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T10:06:50.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EncoderType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EncoderType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\EncoderType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\EncoderType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\EncoderType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T09:14:50.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FluorescentType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FluorescentType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\FluorescentType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FluorescentType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\FluorescentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T01:40:29.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IFBType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\IFBType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\IFBType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:34:15.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IoMModel.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IoMModel.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\IoMModel.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IoMModel.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\IoMModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T10:54:24.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FunctionType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FunctionType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\FunctionType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\FunctionType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\FunctionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T12:06:41.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "McnsControlforFan.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforFan.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlforFan.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlforFan.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlforFan.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwGMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T09:19:40.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "McnsControlColdStorage.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Controls\\McnsControlColdStorage.cs",
+              "ViewState": "AgIAAM8BAAAAAAAAAAAAwNwBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T06:20:59.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Form2.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form2.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\Form2.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form2.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "McnsSchemGenTest\\Form2.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T03:53:47.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IFBOverviewModel.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBOverviewModel.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\IFBOverviewModel.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\IFBOverviewModel.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\IFBOverviewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T05:03:31.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\ResponseModel.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T08:33:09.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CardType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\CardType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\CardType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T07:41:34.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TowerLampType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\TowerLampType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\TowerLampType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\TowerLampType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\TowerLampType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T12:08:15.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ControlVoltageType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControlVoltageType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\ControlVoltageType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\ControlVoltageType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\ControlVoltageType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T08:04:40.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\App.config",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\App.config",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\App.config",
+              "RelativeToolTip": "McnsSchemGenTest\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-17T01:47:26.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CardModel.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardModel.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\CardModel.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\CardModel.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\CardModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T10:54:01.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MotorCableType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\MotorCableType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\MotorCableType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\MotorCableType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\MotorCableType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T05:03:37.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PowerDpType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PowerDpType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\PowerDpType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\PowerDpType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\PowerDpType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:14:48.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form2.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenTest\\Form2.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenTest\\Form2.cs",
+              "RelativeToolTip": "McnsSchemGenTest\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T03:54:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "InverterRegenType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterRegenType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\InverterRegenType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InverterRegenType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\InverterRegenType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:35:14.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "InstallSiteType.cs",
+              "DocumentMoniker": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InstallSiteType.cs",
+              "RelativeDocumentMoniker": "McnsSchemGenEngine\\Models\\InstallSiteType.cs",
+              "ToolTip": "D:\\01.Project\\\uD604\uB300\uBB34\uBCA1\uC2A4\\Program\\McnsSchemGenTest\\McnsSchemGenEngine\\Models\\InstallSiteType.cs",
+              "RelativeToolTip": "McnsSchemGenEngine\\Models\\InstallSiteType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T02:13:01.138Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
